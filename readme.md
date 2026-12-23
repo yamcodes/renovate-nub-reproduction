@@ -11,4 +11,5 @@ With the `nub` manager, Renovate updates `lodash` in `package.json` and regenera
 
 ## Links
 
-- Replacement pull request for https://github.com/renovatebot/renovate/pull/44422
+- Replacement pull request: https://github.com/renovatebot/renovate/pull/49202
+- Original pull request: https://github.com/renovatebot/renovate/pull/44422
